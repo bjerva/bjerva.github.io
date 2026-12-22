@@ -244,6 +244,8 @@ h3 { line-height: 1.25; }
 .publication-arrow { color: var(--accent); font-size: 1.2rem; text-decoration: none; }
 .editorial-grid, .callout-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(3rem, 9vw, 9rem); }
 .editorial-grid h2, .callout-grid h2 { font-size: clamp(2.3rem, 4vw, 3.8rem); }
+.agentic-research { margin-top: clamp(2.5rem, 5vw, 4.5rem); row-gap: 1.5rem; }
+.agentic-research h2 { margin-bottom: 0; text-wrap: balance; }
 .prose { max-width: 720px; color: var(--ink-soft); font-size: 1.07rem; }
 .prose p { margin-bottom: 1.5rem; }
 .course-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; }

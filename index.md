@@ -10,7 +10,7 @@ body_class: home
     <div class="hero-copy reveal">
       <p class="eyebrow">Professor · Natural Language Processing</p>
       <h1>Linguistically grounded NLP for trustworthy AI.</h1>
-      <p class="hero-lead">I am Professor of Natural Language Processing at Aalborg University and lead <a href="{{ '/group/' | relative_url }}">AAU-NLP</a>. My fundamental research investigates how language-based AI systems encode and use meaning, what shapes generalisation across languages and cultures, and when and why they fail. These insights inform work on trustworthy language technologies, with particular emphasis on security, privacy, and factual reliability—from multilingual models to increasingly complex AI systems.</p>
+      <p class="hero-lead">I am Professor of Natural Language Processing at Aalborg University and lead <a href="{{ '/group/' | relative_url }}">AAU-NLP</a>. My fundamental research investigates how language-based AI systems encode and use meaning, what shapes generalisation across languages and cultures, and when and why they fail. These insights inform work on trustworthy language technologies, with particular emphasis on security, privacy and factual reliability in multilingual models and <a href="{{ '/research/#agentic-ai' | relative_url }}">communication between AI agents</a>.</p>
       <div class="hero-actions">
         <a class="button primary" href="{{ '/research/' | relative_url }}">Explore my research</a>
         <a class="button text" href="{{ '/publications/' | relative_url }}">Selected publications <span aria-hidden="true">→</span></a>
@@ -49,7 +49,7 @@ body_class: home
       <article class="evidence-card reveal delay-2">
         <p class="evidence-label">Research and public reach</p>
         <p class="evidence-value">{{ site.data.site_metrics.reach.citations }}</p>
-        <p>citations · {{ site.data.site_metrics.reach.media }} {{ site.data.site_metrics.reach.media_label }}<br><span class="metric-date">as of {{ site.data.site_metrics.reach.as_of }}</span></p>
+        <p>citations <span class="metric-date">({{ site.data.site_metrics.reach.citations_as_of }})</span><br>{{ site.data.site_metrics.reach.media }} {{ site.data.site_metrics.reach.media_label }} <span class="metric-date">({{ site.data.site_metrics.reach.media_as_of }})</span></p>
         <div class="evidence-links"><a href="https://scholar.google.com/citations?user=F9zlUBcAAAAJ&hl=en">Scholar <span aria-hidden="true">↗</span></a><a href="{{ '/service/' | relative_url }}">Engagement <span aria-hidden="true">→</span></a></div>
       </article>
     </div>

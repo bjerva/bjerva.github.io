@@ -9,7 +9,7 @@
 - year: 2026
   title: "Characterizing Memorization in Diffusion Language Models: Generalized Extraction and Sampling Effects"
   authors: "Xiaoyu Luo, Wenrui Yu, Qiongxiu Li, and Johannes Bjerva"
-  venue: "NeurIPS 2026 · Accepted"
+  venue: "NeurIPS 2026"
   themes: ["Security & Privacy"]
   summary: "Develops a generalised extraction framework for diffusion language models, analysing how masking patterns and sampling resolution affect memorisation and training-data leakage."
   url: "https://vbn.aau.dk/en/publications/characterizing-memorization-in-diffusion-language-models-generali/"
@@ -17,7 +17,7 @@
 - year: 2026
   title: "When Topology Betrays Privacy: Lattice-Based Reconstruction Attacks on Secure Aggregation in Decentralized Federated Learning"
   authors: "Wenrui Yu, Changlong Ji, Johannes Bjerva, and Qiongxiu Li"
-  venue: "CCS 2026 · Accepted"
+  venue: "CCS 2026"
   themes: ["Security & Privacy"]
   summary: "Shows how colluding semi-honest nodes can recover model updates from secure aggregates in sparse decentralised federated-learning topologies, enabling reconstruction of private training data."
   url: "https://vbn.aau.dk/en/publications/when-topology-betrays-privacy-lattice-based-reconstruction-attack/"
@@ -45,6 +45,14 @@
   themes: ["Security & Privacy"]
   summary: "Introduces CRAFT, a few-shot black-box attack that recovers captions and sensitive attributes from image embeddings across five open-source and proprietary embedders, while tested defences fail to close the leak without reducing downstream utility."
   url: "https://vbn.aau.dk/en/publications/few-shot-semantic-recovery-attacks-on-image-embeddings/"
+
+- year: 2026
+  title: "An Analysis of Source-Side Diversity in Machine Translation Evaluation"
+  authors: "Esther Ploeger, Johannes Bjerva, Dong Nguyen, and Robert Östling"
+  venue: "WMT 2026"
+  themes: ["Multilingual NLP", "Factuality & Evaluation"]
+  summary: "Finds that repetition in source texts can make translation systems harder to distinguish and give a misleading impression of precision in their scores."
+  url: "https://vbn.aau.dk/en/publications/an-analysis-of-source-side-diversity-in-machine-translation-evalu/"
 
 - year: 2026
   title: "Do LLMs Really Memorize Personally Identifiable Information? Revisiting PII Leakage with a Cue-Controlled Memorization Framework"
@@ -78,7 +86,7 @@
 - year: 2026
   title: "How Good is Your Wikipedia? Auditing Data Quality for Low-resource and Multilingual NLP"
   authors: "Kushal Tatariya, Artur Kulmizev, Wessel Poelman, Esther Ploeger, Marcel Bollmann, Johannes Bjerva, Jiaming Luo, Heather Lent, and Miryam de Lhoneux"
-  venue: "ACL 2026"
+  venue: "ACL 2026 · SAC Highlight"
   themes: ["Factuality & Evaluation", "Multilingual NLP"]
   summary: "Audits non-English Wikipedia with quality filters usually applied to noisy web data, showing that multilingual NLP must treat data quality—not only coverage—as a first-class concern."
   url: "https://vbn.aau.dk/en/publications/how-good-is-your-wikipedia-auditing-data-quality-for-low-resource-2/"
@@ -127,6 +135,14 @@
   themes: ["NLP for Education"]
   summary: "Uses teacher–student LLM simulations to generate educational feedback data, improving smaller models’ feedback quality in expert and model-based evaluations."
   url: "https://vbn.aau.dk/en/publications/sefl-a-framework-for-generating-synthetic-educational-assignment--2/"
+
+- year: 2026
+  title: "Towards Understanding Professional AI Assistant Use: Human-in-the-Loop Topic Modeling of Multi-turn Conversations"
+  authors: "Yiyi Chen, Sukhumarn Archasantisuk, and Johannes Bjerva"
+  venue: "WWW Companion 2026"
+  themes: ["Factuality & Evaluation"]
+  summary: "Introduces HILTON, which groups conversations by topic using model-generated summaries and human feedback to study how people use AI assistants at work."
+  url: "https://vbn.aau.dk/en/publications/towards-understanding-professional-ai-assistant-use-human-in-the-/"
 
 - year: 2025
   title: "Shared Path: Unraveling Memorization in Multilingual LLMs through Language Similarities"

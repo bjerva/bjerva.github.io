@@ -17,6 +17,7 @@ outlets:
 
 reach:
   citations: "2,300+"
-  media: "50+"
+  citations_as_of: "August 2026"
+  media: "55"
   media_label: "press and media records"
-  as_of: "August 2026"
+  media_as_of: "December 2026"
